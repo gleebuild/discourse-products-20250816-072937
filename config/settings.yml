@@ -1,0 +1,4 @@
+plugins:
+  products_enabled:
+    default: true
+    client: true

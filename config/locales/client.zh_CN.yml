@@ -1,0 +1,25 @@
+{
+  "zh_CN": {
+    "js": {
+      "products": {
+        "title": "Products",
+        "page_title": "产品创建",
+        "title_label": "商品标题",
+        "title_placeholder": "请输入商品名称与关键字",
+        "media_section": "主图和视频",
+        "spec_section": "规格和库存价格",
+        "spec_name": "规格",
+        "price": "价格",
+        "stock": "库存",
+        "fill_spec_name": "填写规格名称",
+        "enter_price": "输入售卖价格",
+        "enter_stock": "0",
+        "add_spec_row": "新增一行",
+        "detail_section": "详情图和描述",
+        "desc_placeholder": "输入商品文字描述（选填）",
+        "publish": "上架",
+        "toast_stub": "当前为壳子版本，仅用于验证页面加载，不会保存数据。"
+      }
+    }
+  }
+}

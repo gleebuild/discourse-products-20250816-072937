@@ -1,0 +1,25 @@
+{
+  "en": {
+    "js": {
+      "products": {
+        "title": "Products",
+        "page_title": "Product Creator",
+        "title_label": "Product Title",
+        "title_placeholder": "Enter product name and keywords",
+        "media_section": "Main Images & Video",
+        "spec_section": "Specs & Inventory Pricing",
+        "spec_name": "Spec",
+        "price": "Price",
+        "stock": "Stock",
+        "fill_spec_name": "Enter spec name",
+        "enter_price": "Enter sale price",
+        "enter_stock": "0",
+        "add_spec_row": "Add Row",
+        "detail_section": "Detail Images & Description",
+        "desc_placeholder": "Enter product text description (optional)",
+        "publish": "Publish",
+        "toast_stub": "UI only in this version. No data is saved."
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+<div class="products-admin-wrapper">
+  <h1>{{i18n "products.page_title"}}</h1>
+
+  <section class="block">
+    <label class="block-title">{{i18n "products.title_label"}}</label>
+    <div class="title-row">
+      {{input value=this.title maxlength="60" placeholder=(i18n "products.title_placeholder")}}
+      <span class="count">{{this.titleCount}}/60</span>
+    </div>
+  </section>
+
+  <section class="block">
+    <label class="block-title">{{i18n "products.media_section"}}</label>
+    <div class="media-grid">
+      {{#each this.images as |img|}}
+        <div class="media-thumb">
+          <div class="thumb"></div>
+        </div>
+      {{/each}}
+      <div class="media-thumb add">
+        <span>+</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <label class="block-title">{{i18n "products.spec_section"}}</label>
+    <table class="spec-table">
+      <thead>
+        <tr>
+          <th>{{i18n "products.spec_name"}}</th>
+          <th>{{i18n "products.price"}}</th>
+          <th>{{i18n "products.stock"}}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each this.specs as |row idx|}}
+          <tr>
+            <td>{{input value=row.name placeholder=(i18n "products.fill_spec_name")}}</td>
+            <td>
+              <div class="price-input">
+                <span>¥</span>
+                {{input value=row.price placeholder=(i18n "products.enter_price")}}
+              </div>
+            </td>
+            <td>{{input value=row.stock placeholder=(i18n "products.enter_stock")}}</td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    {{d-button class="btn-primary add-row" label="products.add_spec_row" action="addSpecRow"}}
+  </section>
+
+  <section class="block">
+    <label class="block-title">{{i18n "products.detail_section"}}</label>
+    <div class="detail-grid">
+      {{#each this.details as |d|}}
+        <div class="detail-thumb"><div class="thumb"></div></div>
+      {{/each}}
+      <div class="detail-thumb add"><span>+</span></div>
+    </div>
+    <textarea class="desc" placeholder="{{i18n "products.desc_placeholder"}}"></textarea>
+  </section>
+
+  {{d-button class="btn-primary publish-btn" label="products.publish" action="publish"}}
+</div>
